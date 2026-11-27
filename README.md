@@ -2,9 +2,9 @@
 
 I am a Research Associate at Heinrich Heine University Düsseldorf, a researcher at the Heine Center for Artificial Intelligence and Data Science (HeiCAD), and a Visiting Researcher at GESIS – Leibniz Institute for the Social Sciences.
 
-My research focuses on Artificial Intelligence (AI), Natural Language Processing (NLP), Large Language Models (LLMs), and Generative AI (GenAI). I am particularly interested in how AI systems can learn to reason, understand language, and generalize across domains. My work spans computational argumentation, social media analysis, Conversational AI, and the development of intelligent systems capable of human-like reasoning and language understanding.
+My research focuses on Artificial Intelligence (AI), Natural Language Processing (NLP), Large Language Models (LLMs), and Generative AI (GenAI). I am particularly interested in how AI systems can learn to reason, understand language, and generalize across domains. My work spans computational argumentation, social media analysis, Conversational AI, and the development of intelligent systems capable of human-like reasoning and language understanding. My latest research interests include model sycophancy and system-one models.
 
-With more than five years of research experience, I have developed and evaluated models for NLP and speech-related applications.
+With more than five years of research experience, I have developed and evaluated models for NLP and language-related applications.
 
 My research has been published at leading venues such as ACL, NAACL, and LREC-COLING, and I actively contribute to the community as a reviewer for top-tier NLP conferences.
 
