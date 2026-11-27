@@ -53,6 +53,12 @@ My long-term research vision is to contribute to the development of AI systems t
 
 ---
 
+## 🔬 Ongoing Projects
+
+- **EMO-SCI** - [*Project website*](https://emo-sci.github.io/).<br>International French-German research project investigating scientific distortion, sycophantic behavior in AI systems, and the role of emotions in online science communication.<br>
+
+---
+
 ## 🤓 Committee Lead
 - **CLEF 2026** - [*Generalizability of Argument Identification in Context*](https://touche.webis.de/clef26/touche26-web/generalizable-argument-mining.html).<br>Feger, M., Boland, K., Romberg, J., & Dietze, S.<br>
 
