@@ -132,29 +132,33 @@ My long-term research vision is to contribute to the development of AI systems t
 
 ## 🧪 Technical Skills
 
+**🤖 AI & NLP Research**
+
+- LLMs, Argument Mining, Conversational AI, Information Retrieval, Transformers, SLMs, System-One Models
+
 **💻 Programming Languages**
 
-- Python, SQL, Java, JavaScript, HTML, C/C++, NASM
+- Python, SQL, Java, JavaScript, C/C++, HTML, NASM
 
-**🤖 Artificial Intelligence, Deep Learning & NLP**
+**🧠 LLM Methods & Evaluation**
 
-- PyTorch, TensorFlow, Transformers, Hugging Face Ecosystem, Conversational AI, Information Retrieval, Speech Recognition (ASR), Whisper, Argument Mining
+- Model Evaluation & Benchmarking, RAG, Agentic AI & MCP, LoRA/PEFT, Prompt Engineering
 
-**🧠 Language Models & Generative AI**
+**🛠️ AI Platforms & Tools**
 
-- LLMs, SLMs, Foundation Models, OpenAI API, LangChain, RAG, Agentic AI & MCP, LoRA/PEFT, Prompt Engineering, Evaluation & Benchmarking, Lightning AI, Together AI, vLLM
+- Hugging Face, OpenAI API, OpenRouter, LangChain, GitHub Copilot, OpenAI Codex
 
-**📊 Machine Learning & Data Science**
+**📊 Data Science & Statistics**
 
-- scikit-learn, pandas, NumPy, SciPy, Statistical Analysis & Testing, Model Evaluation, Data Mining
+- Statistical Analysis & Testing, Data Mining, scikit-learn, pandas, NumPy, SciPy
+
+**⚙️ Software Engineering & Infrastructure**
+
+- Git, Docker, CI/CD, GPU-Accelerated Training & Inference, TDD, Django
 
 **🗃️ Databases & Search**
 
-- PostgreSQL, Neo4j, Elasticsearch, SQLite
-
-**⚙️ Software Engineering, MLOps & AI Infrastructure**
-
-- Git, Docker, FastAPI, Django, CI/CD, TDD, GPU-Accelerated Training & Inference
+- PostgreSQL, Elasticsearch, Neo4j, SQLite
 
 ---
 
