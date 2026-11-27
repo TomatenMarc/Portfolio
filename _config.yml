@@ -6,3 +6,9 @@ location: Düsseldorf, Germany
 
 include:
   - llms.txt
+
+exclude:
+  - CONTRIBUTING.md
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
