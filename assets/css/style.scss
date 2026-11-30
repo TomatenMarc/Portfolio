@@ -29,3 +29,92 @@ a:hover {
   color: darkcyan;
   font-weight: normal;
 }
+
+.christmas-theme {
+  --christmas-red: #b91c1c;
+  --christmas-green: #166534;
+  --christmas-gold: #d9a441;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(185, 28, 28, 0.18), transparent 25rem),
+    radial-gradient(circle at 88% 18%, rgba(22, 101, 52, 0.18), transparent 27rem),
+    radial-gradient(circle at 65% 85%, rgba(217, 164, 65, 0.16), transparent 25rem),
+    linear-gradient(145deg, #fff8f4 0%, #edf7f0 55%, #f9f1dc 100%);
+  background-attachment: fixed;
+
+  .wrapper {
+    position: relative;
+  }
+
+  .wrapper::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    width: 100%;
+    height: 5px;
+    background: repeating-linear-gradient(
+      90deg,
+      var(--christmas-red) 0 24px,
+      #f7faf7 24px 48px,
+      var(--christmas-green) 48px 72px,
+      #f7faf7 72px 96px
+    );
+  }
+
+  header h1 {
+    color: var(--christmas-green);
+  }
+
+  header p strong {
+    color: #344e41;
+  }
+
+  .logo {
+    border: 5px solid white;
+    box-shadow:
+      0 0 0 3px var(--christmas-red),
+      0 8px 24px rgba(22, 101, 52, 0.18);
+  }
+
+  .social-icons a {
+    color: var(--christmas-green);
+    transition: color 180ms ease, transform 180ms ease;
+  }
+
+  .social-icons a:hover {
+    color: var(--christmas-red);
+    transform: translateY(-2px);
+  }
+
+  hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(185, 28, 28, 0.38),
+      rgba(22, 101, 52, 0.38),
+      transparent
+    );
+  }
+
+  a {
+    transition: color 180ms ease;
+  }
+}
+
+.snow-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@media (max-width: 600px) {
+  .christmas-theme .wrapper::before {
+    height: 4px;
+  }
+}
